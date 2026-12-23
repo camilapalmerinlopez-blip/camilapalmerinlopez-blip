@@ -16,13 +16,25 @@ Proyecto propio en el que aplico desarrollo web, control de versiones y gestión
 
 [Ver aplicación](https://dulcefuga.vercel.app/) · [Ver código y documentación](https://github.com/camilapalmerinlopez-blip/Dulce_fuga)
 
-### Sistemas ERP e inventarios
+### MiniERP — Inventarios, reportes y auditoría (proyecto académico)
 
-- Implementación y personalización de Odoo para procesos de un negocio propio.
-- Proyecto académico MiniERP de inventario: modelado de datos relacionales y uso de MySQL.
-- Desarrollo de herramientas administrativas para organizar información y apoyar decisiones operativas.
+- PHP y MySQL con arquitectura MVC, procedimientos almacenados, transacciones y validación.
+- Control de productos y categorías, reportes agregados y bitácora mediante triggers.
+- Participación en el subproyecto 4: reportes analíticos y auditoría.
 
-El código de los sistemas internos y los datos del negocio se mantienen privados.
+[Ver código y guía de instalación](https://github.com/camilapalmerinlopez-blip/minierp-inventario)
+
+### Panel de gestión — Demostración de portafolio
+
+- Demo pública inspirada en las necesidades de gestión del negocio, con datos ficticios.
+- Registro de pedidos, inventario, indicadores y cálculo de contribución estimada.
+- JavaScript nativo, separación de lógica e interfaz, y pruebas unitarias con Node.js.
+
+[Ver código y pruebas](https://github.com/camilapalmerinlopez-blip/panel-gestion-demo)
+
+### Sistemas empresariales y documentación
+
+Experiencia en implementación y personalización de Odoo, gestión de procesos y organización del conocimiento con Logseq. El código de los sistemas internos y los datos del negocio se mantienen privados.
 
 ## Tecnologías y herramientas
 
