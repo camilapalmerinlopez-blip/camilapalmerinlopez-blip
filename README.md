@@ -10,7 +10,7 @@ Estudiante de Ingeniería en Software y Sistemas Computacionales. Me interesan e
 | [MiniERP](https://github.com/camilapalmerinlopez-blip/minierp-inventario) | Proyecto académico de inventarios. Subproyecto 4: reportes analíticos y auditoría. | PHP, MySQL, PDO, MVC |
 | [Panel de gestión](https://github.com/camilapalmerinlopez-blip/panel-gestion-demo) | Demostración de registro de pedidos, control de stock e indicadores con datos ficticios. | JavaScript, Node.js |
 
-[Visitar Dulce Fuga](https://dulcefuga.vercel.app/)
+[Visitar Dulce Fuga](https://dulcefuga.vercel.app/) · [Probar panel de gestión](https://camilapalmerinlopez-blip.github.io/panel-gestion-demo/)
 
 ## Experiencia y herramientas
 
